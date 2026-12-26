@@ -11,3 +11,5 @@
 | **WikiText-2 (Qwen2.5-0.5B)** | **PowerSplit (Ours)** | **441.23 MB** | **53.17%** | **32.54** |
 | **Qwen2.5-1.5B (Hardware)** | Original FP16 | 2944.40 MB | — | — |
 | **Qwen2.5-1.5B (Hardware)** | **PowerSplit (Ours)** | **1108.74 MB** | **62.34%** | Fluent Generation |
+![Quantization Accuracy](download.png)
+ 
